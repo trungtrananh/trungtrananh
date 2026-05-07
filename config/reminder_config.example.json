@@ -1,0 +1,14 @@
+{
+  "ten_hien_thi": "bạn",
+  "gio_chao": 6,
+  "gio_ket_thuc": 11,
+  "tieu_de_thong_bao": "Nhắc ETL buổi sáng",
+  "cac_buoc_etl": [
+    "Kiểm tra pipeline / scheduler đêm qua (logs, lỗi).",
+    "Chạy hoặc xác nhận job ETL theo quy trình (staging → warehouse).",
+    "Đối chiếu số liệu mẫu / row count sau khi load.",
+    "Ghi nhận trong ticket hoặc bảng theo dõi nếu có bất thường."
+  ],
+  "lenh_etl_goi_y": "python etl/run_daily.py",
+  "ghi_chu": "Sao chép thành reminder_config.json và chỉnh theo môi trường của bạn."
+}
